@@ -1,0 +1,56 @@
+@import url('base.css');
+
+.financeiro-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.financeiro-full-col {
+    grid-column: 1 / -1;
+}
+
+.financeiro-card {
+    background: var(--cor-fundo-secundaria);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.financeiro-card p {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+#summary-revenue p { color: var(--cor-sucesso); }
+#summary-expenses p { color: var(--cor-erro); }
+#summary-profit p { color: var(--cor-primaria); }
+
+.relatorio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.relatorio-card {
+    background: var(--cor-fundo-secundaria);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.filtros-relatorio .botao {
+    background-color: #f1f1f1;
+    color: var(--cor-texto-principal);
+}
+.filtros-relatorio .botao.ativo {
+    background-color: var(--cor-primaria);
+    color: #fff;
+}
+
+
+@media (max-width: 1200px) {
+    .financeiro-row, .relatorio-grid {
+        grid-template-columns: 1fr;
+    }
+}

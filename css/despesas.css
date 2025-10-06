@@ -1,0 +1,24 @@
+@import url('base.css');
+
+.management-grid {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 30px;
+}
+
+.form-container, .list-container {
+    background: var(--cor-fundo-secundaria);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+td .acoes {
+    display: flex;
+    gap: 5px;
+}
+
+@media (max-width: 992px) {
+    .management-grid {
+        grid-template-columns: 1fr;
+    }
+}

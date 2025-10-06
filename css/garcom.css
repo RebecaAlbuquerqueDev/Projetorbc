@@ -1,0 +1,69 @@
+@import url('base.css');
+
+.grid-mesas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 15px;
+}
+
+.mesa-button {
+    padding: 15px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    background: var(--cor-fundo-secundaria);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.mesa-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px var(--cor-sombra);
+    border-color: var(--cor-primaria);
+}
+
+.mesa-button i.fa-table {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    border: none;
+}
+
+.mesa-button.disponivel i { 
+    color: var(--cor-primaria);
+    border: none;
+ }
+.mesa-button.ocupada i { color: var(--cor-erro); }
+.mesa-button.aguardando_pagamento i { color: var(--cor-aviso); }
+.mesa-button.minha-mesa { border: 2px solid var(--cor-primaria); }
+
+.filtros-categoria button{
+    border: none;
+    border-radius: 30px;
+    height: 20px;
+    width: 80px;
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+.aba-pedidos {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 400px;
+    height: 100%;
+    background-color: var(--cor-fundo-secundaria);
+    border-left: 1px solid var(--cor-borda);
+    padding: 20px;
+    transition: right 0.3s ease;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+}
+
+.aba-pedidos.open { right: 0; }
+.aba-pedidos .grade { flex: 1; overflow-y: auto; }
+#listaPedidos li { background-color: #f1f1f1; }
+
+@media (max-width: 768px) {
+    .aba-pedidos { width: 95%; }
+}
